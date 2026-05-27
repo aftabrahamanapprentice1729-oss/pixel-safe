@@ -41,7 +41,7 @@ If you want to run this tool on your own computer for development:
 
 1.  **Clone the repository**
     ```bash
-    git clone [https://github.com/YOUR_USERNAME/pixel-safe.git](https://github.com/YOUR_USERNAME/pixel-safe.git)
+    git clone [https://github.com/aftabrahamanapprentice1729-oss/pixel-safe.git](https://github.com/aftabrahamanapprentice1729-oss/pixel-safe.git)
     cd pixel-safe
     ```
 
